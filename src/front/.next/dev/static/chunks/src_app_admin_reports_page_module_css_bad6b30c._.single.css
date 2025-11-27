@@ -1,0 +1,90 @@
+/* [project]/src/app/admin/reports/page.module.css [app-client] (css) */
+.page-module__SRd4NW__main {
+  background-color: var(--background);
+  min-height: 100vh;
+  padding: 80px 16px 24px;
+}
+
+.page-module__SRd4NW__container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.page-module__SRd4NW__title {
+  color: var(--foreground);
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.page-module__SRd4NW__loading {
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.page-module__SRd4NW__grid {
+  flex-direction: column;
+  gap: 12px;
+  display: flex;
+}
+
+.page-module__SRd4NW__card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  text-decoration: none;
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+  display: flex;
+}
+
+.page-module__SRd4NW__card:hover {
+  border-color: var(--primary);
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px #00000014;
+}
+
+.page-module__SRd4NW__cardIcon {
+  background-color: var(--secondary);
+  border-radius: 8px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  display: flex;
+}
+
+.page-module__SRd4NW__cardIcon svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--primary);
+}
+
+.page-module__SRd4NW__cardLink {
+  color: var(--card-foreground);
+  flex: 1;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.page-module__SRd4NW__cardArrow {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.page-module__SRd4NW__cardArrow svg {
+  width: 24px;
+  height: 24px;
+  fill: var(--muted);
+  transition: fill .2s;
+}
+
+.page-module__SRd4NW__card:hover .page-module__SRd4NW__cardArrow svg {
+  fill: var(--primary);
+}
+
+/*# sourceMappingURL=src_app_admin_reports_page_module_css_bad6b30c._.single.css.map*/

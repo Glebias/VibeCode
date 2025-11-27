@@ -1,0 +1,60 @@
+/* [project]/src/app/user/vacancies/page.module.css [app-client] (css) */
+.page-module__I5MKHG__main {
+  background-color: var(--background);
+  min-height: 100vh;
+  padding: 80px 16px 24px;
+}
+
+.page-module__I5MKHG__container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.page-module__I5MKHG__title {
+  color: var(--foreground);
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.page-module__I5MKHG__grid {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  display: grid;
+}
+
+.page-module__I5MKHG__card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform .2s, box-shadow .2s;
+  display: block;
+}
+
+.page-module__I5MKHG__card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px #0000001a;
+}
+
+.page-module__I5MKHG__cardTitle {
+  color: var(--card-foreground);
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.page-module__I5MKHG__cardReq {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.page-module__I5MKHG__loading {
+  text-align: center;
+  color: var(--muted);
+  padding: 48px 0;
+}
+
+/*# sourceMappingURL=src_app_user_vacancies_page_module_css_bad6b30c._.single.css.map*/

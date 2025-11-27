@@ -1,0 +1,176 @@
+/* [project]/src/app/admin/create/page.module.css [app-client] (css) */
+.page-module__QlVYEW__main {
+  background-color: var(--background);
+  min-height: 100vh;
+  padding: 80px 16px 24px;
+}
+
+.page-module__QlVYEW__container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.page-module__QlVYEW__title {
+  color: var(--foreground);
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.page-module__QlVYEW__form {
+  flex-direction: column;
+  gap: 20px;
+  display: flex;
+}
+
+.page-module__QlVYEW__field {
+  flex-direction: column;
+  gap: 8px;
+  display: flex;
+}
+
+.page-module__QlVYEW__label {
+  color: var(--foreground);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.page-module__QlVYEW__input, .page-module__QlVYEW__textarea {
+  border: 1px solid var(--border);
+  background-color: var(--card);
+  color: var(--foreground);
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 16px;
+  transition: border-color .2s;
+}
+
+.page-module__QlVYEW__input:focus, .page-module__QlVYEW__textarea:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+.page-module__QlVYEW__textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.page-module__QlVYEW__questionsList {
+  flex-direction: column;
+  gap: 10px;
+  display: flex;
+}
+
+.page-module__QlVYEW__questionRow {
+  align-items: center;
+  gap: 10px;
+  display: flex;
+}
+
+.page-module__QlVYEW__questionNumber {
+  background-color: var(--secondary);
+  width: 28px;
+  height: 28px;
+  color: var(--primary);
+  border-radius: 50%;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+}
+
+.page-module__QlVYEW__questionInput {
+  border: 1px solid var(--border);
+  background-color: var(--card);
+  color: var(--foreground);
+  border-radius: 8px;
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 15px;
+  transition: border-color .2s;
+}
+
+.page-module__QlVYEW__questionInput:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+.page-module__QlVYEW__removeButton {
+  background-color: #0000;
+  border-radius: 6px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  transition: background-color .2s;
+  display: flex;
+}
+
+.page-module__QlVYEW__removeButton:hover {
+  background-color: #ef44441a;
+}
+
+.page-module__QlVYEW__removeButton svg {
+  fill: #ef4444;
+  width: 18px;
+  height: 18px;
+}
+
+.page-module__QlVYEW__addButton {
+  color: var(--primary);
+  background-color: var(--secondary);
+  border-radius: 8px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity .2s;
+  display: flex;
+}
+
+.page-module__QlVYEW__addButton:hover {
+  opacity: .8;
+}
+
+.page-module__QlVYEW__addButton svg {
+  width: 18px;
+  height: 18px;
+  fill: var(--primary);
+}
+
+.page-module__QlVYEW__button {
+  color: var(--primary-foreground);
+  background-color: var(--primary);
+  border-radius: 8px;
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: opacity .2s, transform .2s;
+}
+
+.page-module__QlVYEW__button:hover {
+  opacity: .9;
+  transform: translateY(-2px);
+}
+
+.page-module__QlVYEW__button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.page-module__QlVYEW__success {
+  color: #166534;
+  background-color: #dcfce7;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+}
+
+/*# sourceMappingURL=src_app_admin_create_page_module_css_bad6b30c._.single.css.map*/

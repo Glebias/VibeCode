@@ -1,0 +1,88 @@
+.main {
+  min-height: 100vh;
+  padding: 80px 16px 24px;
+  background-color: var(--background);
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-bottom: 24px;
+}
+
+.loading {
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: var(--primary);
+}
+
+.cardIcon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--secondary);
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.cardIcon svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--primary);
+}
+
+/* Заменяем cardContent на простой cardLink */
+.cardLink {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--card-foreground);
+}
+
+.cardArrow {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.cardArrow svg {
+  width: 24px;
+  height: 24px;
+  fill: var(--muted);
+  transition: fill 0.2s ease;
+}
+
+.card:hover .cardArrow svg {
+  fill: var(--primary);
+}

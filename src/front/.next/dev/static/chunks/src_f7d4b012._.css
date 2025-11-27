@@ -1,0 +1,87 @@
+/* [project]/src/components/RoleSelection.module.css [app-client] (css) */
+.RoleSelection-module__kgPwqa__container {
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 24px;
+  display: flex;
+}
+
+.RoleSelection-module__kgPwqa__title {
+  color: var(--foreground);
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.RoleSelection-module__kgPwqa__subtitle {
+  color: var(--muted);
+  text-align: center;
+  margin-top: -16px;
+  font-size: 16px;
+}
+
+.RoleSelection-module__kgPwqa__cards {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  display: flex;
+}
+
+.RoleSelection-module__kgPwqa__card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 32px 48px;
+  text-decoration: none;
+  transition: transform .2s, box-shadow .2s;
+  display: flex;
+}
+
+.RoleSelection-module__kgPwqa__card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px #0000001a;
+}
+
+.RoleSelection-module__kgPwqa__cardIcon {
+  background-color: var(--secondary);
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 64px;
+  height: 64px;
+  display: flex;
+}
+
+.RoleSelection-module__kgPwqa__cardIcon svg {
+  width: 32px;
+  height: 32px;
+  fill: var(--primary);
+}
+
+.RoleSelection-module__kgPwqa__cardTitle {
+  color: var(--card-foreground);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.RoleSelection-module__kgPwqa__cardDescription {
+  color: var(--muted);
+  text-align: center;
+  font-size: 14px;
+}
+
+/* [project]/src/app/page.module.css [app-client] (css) */
+.page-module___8aEwW__main {
+  background-color: var(--background);
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 16px;
+  display: flex;
+}
+
+/*# sourceMappingURL=src_f7d4b012._.css.map*/
